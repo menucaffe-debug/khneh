@@ -132,10 +132,10 @@ window.KH_MENU = {
    "id": 104,
    "ar": "شاي ماتشا سكر معدل",
    "it": "Matcha con zucchero regolato",
-   "price": "10 د.ل",
    "cat": "hotcoffee",
    "sub": "hot_tea",
-   "img": "hotmatcha.webp"
+   "img": "hotmatcha.webp",
+   "price": "10 د.ل"
   },
   {
    "id": 905,
