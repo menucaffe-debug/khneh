@@ -11,7 +11,7 @@ window.KH_CARWASH = {
      "name": "غسيل داخلي وخارجي معقولة",
      "tag": "داخلي + خارجي",
      "price": "35",
-     "img": ""
+     "img": "imgmxjhjsva098.jpg"
     },
     {
      "name": "غسيل داخلي وخارجي متوسطة",
